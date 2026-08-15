@@ -50,13 +50,29 @@ My current interests include:
 * Backend systems & REST APIs
 * Competitive Programming & DSA
 
-###  Education
+## Education
 
-**B.Tech - Computer Science Engineering (Data Science)**
-VNR Vignana Jyothi Institute of Engineering & Technology
-**2024 – 2028 · CGPA: 9.125 / 10**
+<div align="center">
 
-</br>
+<table width="94%">
+<tr>
+<td width="70%" valign="top">
+
+<strong>B.Tech - Computer Science Engineering (Data Science)</strong><br/>
+VNR Vignana Jyothi Institute of Engineering & Technology, Hyderabad
+
+</td>
+
+<td width="30%" align="right" valign="top">
+
+<strong>2024 - 2028</strong><br/>
+CGPA: <strong>9.125 / 10</strong>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
